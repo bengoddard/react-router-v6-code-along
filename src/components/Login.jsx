@@ -1,9 +1,10 @@
+import NavBar from "./NavBar";
 
 function Login() {
     return (
         <>
             <header>
-                {/*NavBar*/}
+                <NavBar />
             </header>
             <main>
                 <h1>Login</h1>
